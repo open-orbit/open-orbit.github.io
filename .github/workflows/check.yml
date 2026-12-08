@@ -15,3 +15,9 @@ jobs:
           python-version: '3.12'
       - run: python tools/render.py --check
       - run: python tools/check.py
+      - name: Verify a custom-origin export
+        run: |
+          site="$RUNNER_TEMP/orbit-website"
+          python tools/render.py --origin https://orbit.crlab.uk --output "$site"
+          python tools/render.py --origin https://orbit.crlab.uk --output "$site" --check
+          python tools/check.py --directory "$site"

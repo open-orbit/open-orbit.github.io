@@ -12,5 +12,7 @@ python tools/check.py
 python -m http.server 8000 --directory docs
 ```
 
-GitHub Pages publishes `main:/docs`. See [site.json](site.json) for source and
-page locations and [LICENSE.md](LICENSE.md) for terms.
+GitHub Pages publishes `main:/docs`. The same site can be exported for a
+separate server. See [deployment](DEPLOYMENT.md) for the export and HTTPS
+setup, [site.json](site.json) for source locations and [LICENSE.md](LICENSE.md)
+for asset terms.

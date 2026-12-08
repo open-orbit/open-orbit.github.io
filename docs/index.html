@@ -3,49 +3,118 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Open ORBIT publishes versioned digital twin exchange contracts and reproducible construction examples.">
-  <meta name="theme-color" content="#0d1720">
+  <meta name="description" content="An open specification for exchanging construction digital twin data.">
+  <meta name="theme-color" content="#f8fafb">
   <link rel="canonical" href="https://open-orbit.github.io/">
   <link rel="stylesheet" href="/assets/site.css">
-  <link rel="icon" href="/assets/orbit-logo.png" type="image/png">
-  <title>Home · Open ORBIT</title>
+  <link rel="icon" href="/assets/orbit-mark.png" type="image/png">
+  <title>Open ORBIT · Construction digital twins</title>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
   <header class="top"><div class="wrap head">
-    <a class="brand" href="/" aria-label="Open ORBIT home"><img src="/assets/orbit-logo.png" alt="" width="48" height="32"><span>OPEN ORBIT</span></a>
-    <nav aria-label="Main navigation"><a href="/specification/">Specification</a><a href="/tools/">Tools</a><a href="/research/">Research</a><a class="github" href="https://github.com/open-orbit">GitHub <span aria-hidden="true">↗</span></a></nav>
+    <a class="brand" href="/" aria-label="Open ORBIT home" aria-current="page">
+      <img src="/assets/orbit-mark.png" width="36" height="32" alt="">
+      <span>Open ORBIT</span>
+    </a>
+    <nav aria-label="Main navigation"><a href="/specification/">Specification</a><a href="/tools/">Tools</a><a href="/research/">Research</a><a class="github" href="https://github.com/open-orbit/orbit">GitHub <span aria-hidden="true">↗</span></a></nav>
   </div></header>
   <main id="content" class="wrap">
 <section class="hero" aria-labelledby="home-title">
-  <div class="hero-text">
-    <p class="eyebrow">Open Representation of Built Information and Twins</p>
-    <h1 id="home-title">A common language for built-environment digital twins.</h1>
-    <p>Link model objects, places, schedules and field evidence across construction tools with a versioned exchange contract.</p>
-    <div class="actions"><a class="button primary" href="/specification/">Read the specification</a><a class="button" href="/tools/">Try the tools</a></div>
+  <div class="intro">
+    <h1 id="home-title">Construction data, connected.</h1>
+    <p class="lede">ORBIT is an open specification for digital twins. It keeps model objects, site coordinates and schedule activities linked when data moves between construction tools.</p>
+    <div class="actions">
+      <a class="button" href="/specification/">Read the specification <span aria-hidden="true">→</span></a>
+      <a class="text-link" href="/tools/">Get the tools</a>
+    </div>
   </div>
-  <div class="hero-art"><img src="/assets/orbit-logo.png" alt="The official Open ORBIT ring logo" width="1536" height="1024"></div>
+  <section class="exchange" aria-labelledby="exchange-title">
+  <div class="exchange-header">
+    <h2 id="exchange-title">Staging exchange</h2>
+    <a href="https://github.com/open-orbit/orbit/blob/v0.1.0/examples/staging-exchange/0.1.0/staging-area.json">Example JSON <span aria-hidden="true">↗</span></a>
+  </div>
+  <fieldset class="exchange-control">
+    <legend class="sr-only">Choose a record in the example exchange</legend>
+    <input type="radio" checked name="record" id="show-model" aria-controls="pane-model"><label for="show-model">Model</label>
+    <input type="radio" name="record" id="show-location" aria-controls="pane-location"><label for="show-location">Location</label>
+    <input type="radio" name="record" id="show-schedule" aria-controls="pane-schedule"><label for="show-schedule">Schedule</label>
+    <div class="panels">
+      <figure class="exchange-pane" id="pane-model">
+        <div class="diagram">
+          <svg viewBox="0 0 450 190" aria-hidden="true">
+            <path class="wire dashed" d="m45 115 137-80 222 44-137 80zM83 122l135-78m-86 89 135-79m-84 88 134-78m-84 88 134-78M79 95l222 44M114 75l222 44m-187-64 220 44"/>
+            <path class="shape" d="m112 105 79-46 138 27-79 46z"/>
+            <path class="edge" d="M112 105v12l138 28 79-46V86m-79 46v13"/>
+            <circle class="target" cx="229" cy="96" r="4"/>
+            <path class="pointer" d="M229 96V51h133"/>
+            <text x="365" y="55">staging-a</text>
+          </svg>
+        </div>
+        <figcaption><span>IFC staging area</span><code>staging-a</code></figcaption>
+      </figure>
+      <figure class="exchange-pane" id="pane-location">
+        <div class="diagram">
+          <svg viewBox="0 0 450 190" aria-hidden="true">
+            <path class="wire dashed" d="M57 47h336M57 86h336M57 125h336M57 164h336M90 29v135m60-135v135m60-135v135m60-135v135m60-135v135m60-135v135"/>
+            <path class="wire" d="M57 27v137h337m-10-5 10 5-10 5M52 37l5-10 5 10"/>
+            <path class="pointer dashed" d="M57 86h153v78"/>
+            <circle class="target" cx="210" cy="86" r="7"/>
+            <text x="225" y="79">staging-a</text>
+            <text x="402" y="169">E</text><text x="43" y="27">N</text>
+          </svg>
+        </div>
+        <figcaption><span>Projected location <small>EPSG:32618 · metres</small></span><code>499996 E, 4500003 N</code></figcaption>
+      </figure>
+      <figure class="exchange-pane" id="pane-schedule">
+        <div class="diagram">
+          <svg viewBox="0 0 450 190" aria-hidden="true">
+            <path class="wire dashed" d="M48 47h354M48 89h354M48 131h354M48 164h354M65 40v125m55-125v125m55-125v125m55-125v125m55-125v125m55-125v125m55-125v125"/>
+            <rect class="shape" x="65" y="57" width="126" height="24" rx="3"/>
+            <text x="76" y="73">Preparation</text>
+            <rect class="shape" x="266" y="100" width="129" height="24" rx="3"/>
+            <text x="277" y="116">Delivery</text>
+            <path class="pointer" d="M191 69h25v43h50m-7-4 7 4-7 4"/>
+            <text x="222" y="94">60 min</text>
+          </svg>
+        </div>
+        <figcaption><span>Finish-to-start precedence</span><code>60 min elapsed lag</code></figcaption>
+      </figure>
+    </div>
+  </fieldset>
 </section>
-<section class="versions" aria-label="Specification status">
-  <a href="/specification/#accepted"><span>Accepted profile</span><strong>Staging Exchange <code>0.1.0</code></strong></a>
-  <a href="/specification/#draft"><span>Proposed draft</span><strong>Composed Twin <code>0.2.0-draft.1</code></strong></a>
 </section>
-<section class="section" aria-labelledby="evidence-title">
-  <div class="section-head"><h2 id="evidence-title">Measured reference results</h2><a href="/research/">See the methods and limits <span aria-hidden="true">↗</span></a></div>
-  <div class="grid metrics">
-    <article><strong>8 / 8</strong><p>Fact groups preserved by each of three staging exchange paths.</p></article>
-    <article><strong>22 / 22</strong><p>Fact groups preserved in each direction between Python and TypeScript in the synthetic beam case.</p></article>
-    <article><strong>12 / 12</strong><p>Scripted tool tasks passed through both the local and MCP interfaces.</p></article>
+<section class="releases" aria-label="Specification versions">
+  <a href="/specification/#accepted">
+    <span class="eyebrow">Accepted profile</span>
+    <strong>Staging Exchange <code>0.1.0</code></strong>
+    <span class="release-arrow" aria-hidden="true">→</span>
+  </a>
+  <a href="/specification/#draft">
+    <span class="eyebrow">Draft under review</span>
+    <strong>Composed Twin <code>0.2.0-draft.1</code></strong>
+    <span class="release-arrow" aria-hidden="true">→</span>
+  </a>
+</section>
+<section class="content-grid evidence" aria-labelledby="evidence-title">
+  <div><h2 id="evidence-title">Evidence you can reproduce</h2>
+    <p>Three documented cases cover staging, beam installation and exchange with published survey and schedule data. The report gives the source files, expected results and the limits of each case.</p>
+    <p><a class="text-link" href="/research/">Open the cases and methods <span aria-hidden="true">→</span></a></p>
+  </div>
+  <div><h2>Implement the exchange</h2>
+    <p>Start with a sample file and the validator, or use the Python and TypeScript SDKs to read ORBIT data in your own tools.</p>
+    <p><a class="text-link" href="/tools/">Browse tools and examples <span aria-hidden="true">→</span></a></p>
   </div>
 </section>
-<section class="section" aria-labelledby="paths-title"><div class="section-head"><h2 id="paths-title">Choose a starting point</h2></div><div class="grid">
-<article class="panel"><h3>Build an exchange</h3><p>Use a versioned profile, exact schemas and passing and failing examples.</p><a href="/specification/">Explore wire contracts <span aria-hidden="true">↗</span></a></article>
-<article class="panel"><h3>Run a construction case</h3><p>Try the SDKs, IFC and P6 adapters, and the local site viewer.</p><a href="/tools/">Open the tool guide <span aria-hidden="true">↗</span></a></article>
-<article class="panel"><h3>Reproduce the study</h3><p>Review the cases, expected facts and unchanged evidence boundary.</p><a href="/research/">Open the research package <span aria-hidden="true">↗</span></a></article>
-</div></section>
 </main>
-  <footer><div class="wrap foot"><span>Open Representation of Built Information and Twins</span><div>
-    <a href="https://github.com/open-orbit/orbit/blob/main/ROADMAP.md">Roadmap</a> <a href="https://github.com/open-orbit/orbit/blob/main/LICENSE.md">Licenses</a> <a href="/llms.txt">For agents</a>
-  </div></div></footer>
+  <footer><div class="wrap foot">
+    <div><a class="footer-name" href="/">Open ORBIT</a><p>Open Representation of Built Information and Twins</p></div>
+    <nav aria-label="Project links">
+      <a href="https://github.com/open-orbit/orbit/blob/main/ROADMAP.md">Roadmap</a>
+      <a href="https://github.com/open-orbit/orbit/blob/main/CONTRIBUTING.md">Contribute</a>
+      <a href="https://github.com/open-orbit/orbit/blob/main/LICENSE.md">Licenses</a>
+      <a href="/llms.txt">Machine-readable index</a>
+    </nav>
+  </div></footer>
 </body>
 </html>

@@ -4,29 +4,45 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Read the accepted Staging Exchange profile and the proposed ORBIT composed-twin contract.">
-  <meta name="theme-color" content="#0d1720">
+  <meta name="theme-color" content="#f8fafb">
   <link rel="canonical" href="https://open-orbit.github.io/specification/">
   <link rel="stylesheet" href="/assets/site.css">
-  <link rel="icon" href="/assets/orbit-logo.png" type="image/png">
+  <link rel="icon" href="/assets/orbit-mark.png" type="image/png">
   <title>Specification · Open ORBIT</title>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
   <header class="top"><div class="wrap head">
-    <a class="brand" href="/" aria-label="Open ORBIT home"><img src="/assets/orbit-logo.png" alt="" width="48" height="32"><span>OPEN ORBIT</span></a>
-    <nav aria-label="Main navigation"><a href="/specification/" aria-current="page">Specification</a><a href="/tools/">Tools</a><a href="/research/">Research</a><a class="github" href="https://github.com/open-orbit">GitHub <span aria-hidden="true">↗</span></a></nav>
+    <a class="brand" href="/" aria-label="Open ORBIT home">
+      <img src="/assets/orbit-mark.png" width="36" height="32" alt="">
+      <span>Open ORBIT</span>
+    </a>
+    <nav aria-label="Main navigation"><a href="/specification/" aria-current="page">Specification</a><a href="/tools/">Tools</a><a href="/research/">Research</a><a class="github" href="https://github.com/open-orbit/orbit">GitHub <span aria-hidden="true">↗</span></a></nav>
   </div></header>
-  <main id="content" class="wrap"><div class="heading"><h1>Specification</h1><p>Use the released profile for the staging exchange. Review the composed-twin draft for the broader module contract.</p></div>
-<section class="doc" id="accepted"><p class="eyebrow">Accepted profile</p><h2>Staging Exchange 0.1.0</h2>
-<p>The accepted profile connects a source-identified model asset, projected position and schedule activity. It defines same-source finish-to-start precedence with elapsed time.</p>
-<ul class="links"><li><a href="https://github.com/open-orbit/orbit/blob/main/specification/profiles/staging-exchange/README.md">Profile and semantic rules</a></li><li><a href="https://github.com/open-orbit/orbit/blob/main/schemas/staging-exchange-0.1.0.schema.json">JSON Schema</a></li><li><a href="https://github.com/open-orbit/orbit/releases/tag/v0.1.0">Release and checked fixtures</a></li></ul></section>
-<section class="doc" id="draft"><p class="eyebrow">Proposed draft</p><h2>Composed Twin 0.2.0-draft.1</h2>
-<p>The Universal Core defines source scope, identity, relationships, time and revisions. The draft composes eight domain modules and includes a JSON-LD view, package, read API and revision notification.</p>
-<ul class="links"><li><a href="https://github.com/open-orbit/orbit/blob/main/specification/core/universal-core.md">Universal Core</a></li><li><a href="https://github.com/open-orbit/orbit/blob/main/specification/composition.md">Composition and extensions</a></li><li><a href="https://github.com/open-orbit/orbit/blob/main/specification/exchange/README.md">Technical contracts</a></li><li><a href="https://github.com/open-orbit/orbit/blob/main/conformance/composed-twin-0.2.0-draft.1.md">Draft conformance</a></li><li><a href="https://github.com/open-orbit/orbit/blob/main/rfcs/0002-composed-twin.md">RFC 0002 and open review questions</a></li></ul></section>
-<section class="doc" id="discovery"><h2>Machine discovery</h2><ul class="links"><li><a href="https://github.com/open-orbit/orbit/blob/main/orbit.json">Project manifest</a></li><li><a href="https://github.com/open-orbit/orbit/blob/main/specification/modules/index.json">Module index</a></li><li><a href="https://github.com/open-orbit/orbit/blob/main/agent/capabilities.json">Agent capabilities and permissions</a></li></ul></section>
+  <main id="content" class="wrap"><header class="page-title"><h1>Specification</h1><p>The released profile covers a small staging exchange. The composed-twin draft proposes a wider set of modules and exchange formats.</p></header>
+<section class="content-grid doc" id="accepted">
+  <div><p class="eyebrow">Accepted profile</p><h2>Staging Exchange <span class="version">0.1.0</span></h2></div>
+  <div><p>Links a model asset to a projected position and a schedule activity. It supports finish-to-start precedence within one schedule, with lag measured in elapsed time.</p>
+  <ul class="source-links"><li><a href="https://github.com/open-orbit/orbit/blob/v0.1.0/specification/profiles/staging-exchange/README.md">Profile and semantic rules</a></li><li><a href="https://github.com/open-orbit/orbit/blob/v0.1.0/schemas/staging-exchange-0.1.0.schema.json">JSON Schema</a></li><li><a href="https://github.com/open-orbit/orbit/releases/tag/v0.1.0">Release and validation fixtures</a></li></ul></div>
+</section>
+<section class="content-grid doc" id="draft">
+  <div><p class="eyebrow">Draft under review</p><h2>Composed Twin <span class="version">0.2.0-draft.1</span></h2></div>
+  <div><p>The draft models identity, relationships, source and revision across eight domain modules. It also proposes a JSON-LD view, a portable package, a read API and revision notifications.</p>
+  <ul class="source-links"><li><a href="https://github.com/open-orbit/orbit/blob/main/specification/core/universal-core.md">Universal Core</a></li><li><a href="https://github.com/open-orbit/orbit/blob/main/specification/composition.md">Composition and extensions</a></li><li><a href="https://github.com/open-orbit/orbit/blob/main/specification/exchange/README.md">Technical contracts</a></li><li><a href="https://github.com/open-orbit/orbit/blob/main/conformance/composed-twin-0.2.0-draft.1.md">Draft conformance</a></li><li><a href="https://github.com/open-orbit/orbit/blob/main/rfcs/0002-composed-twin.md">RFC 0002 and review questions</a></li></ul></div>
+</section>
+<section class="content-grid doc" id="discovery">
+  <div><h2>Machine-readable files</h2></div><div>
+  <ul class="source-links"><li><a href="https://github.com/open-orbit/orbit/blob/main/orbit.json">Project manifest</a></li><li><a href="https://github.com/open-orbit/orbit/blob/main/specification/modules/index.json">Module index</a></li><li><a href="https://github.com/open-orbit/orbit/blob/main/agent/capabilities.json">Tool capabilities and permissions</a></li></ul></div>
+</section>
 </main>
-  <footer><div class="wrap foot"><span>Open Representation of Built Information and Twins</span><div>
-    <a href="https://github.com/open-orbit/orbit/blob/main/ROADMAP.md">Roadmap</a> <a href="https://github.com/open-orbit/orbit/blob/main/LICENSE.md">Licenses</a> <a href="/llms.txt">For agents</a>
-  </div></div></footer>
+  <footer><div class="wrap foot">
+    <div><a class="footer-name" href="/">Open ORBIT</a><p>Open Representation of Built Information and Twins</p></div>
+    <nav aria-label="Project links">
+      <a href="https://github.com/open-orbit/orbit/blob/main/ROADMAP.md">Roadmap</a>
+      <a href="https://github.com/open-orbit/orbit/blob/main/CONTRIBUTING.md">Contribute</a>
+      <a href="https://github.com/open-orbit/orbit/blob/main/LICENSE.md">Licenses</a>
+      <a href="/llms.txt">Machine-readable index</a>
+    </nav>
+  </div></footer>
 </body>
 </html>

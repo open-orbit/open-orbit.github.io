@@ -1,5 +1,6 @@
 """Verify the public site's local assets, pages and fragments."""
 
+import argparse
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -25,7 +26,10 @@ class Page(HTMLParser):
 
 
 def main():
-    pages = {url: Page(ROOT / url.strip("/") / "index.html") for _, url, _, _ in PAGES}
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--directory", type=Path, default=ROOT)
+    root = parser.parse_args().directory
+    pages = {url: Page(root / url.strip("/") / "index.html") for _, url, _, _ in PAGES}
     for url, document in pages.items():
         for destination in document.references:
             parsed = urlsplit(destination)
@@ -35,7 +39,7 @@ def main():
             if target in pages:
                 if parsed.fragment and parsed.fragment not in pages[target].ids:
                     raise ValueError(f"Unknown anchor on {url}: {destination}")
-            elif not target.startswith("/") or not (ROOT / target.lstrip("/")).is_file():
+            elif not target.startswith("/") or not (root / target.lstrip("/")).is_file():
                 raise ValueError(f"Unknown site path on {url}: {destination}")
     print(f"Checked {len(pages)} pages for local links and fragments.")
 
