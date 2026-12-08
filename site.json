@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "site": "https://open-orbit.github.io/",
+  "repository": "https://github.com/open-orbit/open-orbit.github.io",
+  "canonicalSpecification": "https://github.com/open-orbit/orbit",
+  "researchRevision": "81b476b58e200a795fdbb55d36cf90ae32bcff46",
+  "publication": {"branch": "main", "directory": "docs"},
+  "supportedSpecificationVersions": ["0.1.0", "0.2.0-draft.1"],
+  "pages": {"home": "docs/index.html", "specification": "docs/specification/index.html", "tools": "docs/tools/index.html", "research": "docs/research/index.html"},
+  "entryPoints": {"readme": "README.md", "agentGuide": "AGENTS.md", "readingList": "docs/llms.txt", "render": "tools/render.py", "validation": "tools/check.py"}
+}

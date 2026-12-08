@@ -1,0 +1,6 @@
+# Open ORBIT documentation website
+
+- [Public site](https://open-orbit.github.io/)
+- [Site manifest](site.json)
+- [Documentation discovery](docs/llms.txt)
+- [Canonical project manifest](https://github.com/open-orbit/orbit/blob/main/orbit.json)
